@@ -1,0 +1,5 @@
+[core]
+    remote = s3storage
+['remote "s3storage"']
+    url = s3://awsdetectiom/dvc-store
+    region = eu-west-1
