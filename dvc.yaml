@@ -1,0 +1,20 @@
+﻿stages:
+  train:
+    cmd: poetry run python training/train.py
+    deps:
+      - training/dataset.py
+      - training/train.py
+      - data/
+    outs:
+      - models/best_model.pth
+    metrics:
+      - metrics/train_metrics.json:
+          cache: false
+
+  export_onnx:
+    cmd: poetry run python training/export_onnx.py
+    deps:
+      - training/export_onnx.py
+      - models/best_model.pth
+    outs:
+      - models/model.onnx
