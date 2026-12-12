@@ -1,0 +1,22 @@
+[project]
+name = "surface-defect-detection-aws"
+version = "0.1.0"
+description = "Automated surface defect segmentation with ResNet-UNet, DVC, and AWS"
+authors = [
+    {name = "Marian Martyn",email = "marian.martyn@medtronic.com"}
+]
+readme = "README.md"
+requires-python = "^3.10"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.2.0,<10.0.0)",
+    "ruff (>=0.17.7,<0.18.0)"
+]
