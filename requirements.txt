@@ -1,0 +1,13 @@
+﻿torch>=2.1.0
+torchvision>=0.16.0
+segmentation-models-pytorch>=0.3.3
+albumentations>=1.4.0
+onnx>=1.15.0
+onnxruntime>=1.17.0
+fastapi>=0.110.0
+uvicorn>=0.27.0
+streamlit>=1.32.0
+boto3>=1.34.0
+opencv-python-headless>=4.9.0
+pillow>=10.2.0
+numpy>=1.26.0
