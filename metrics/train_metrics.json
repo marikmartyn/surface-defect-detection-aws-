@@ -1,0 +1,9 @@
+{
+  "best_epoch": 2,
+  "category": "metal_nut",
+  "train_loss": 0.5679,
+  "val_loss": 0.5218,
+  "val_dice": 0.8337,
+  "val_iou": 0.7148,
+  "val_recall": 0.8445
+}
